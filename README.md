@@ -1,53 +1,119 @@
-# 📊 Executive Sales, Product & Regional Analytics Dashboard (Power BI)
+# 📊  Sales Dashboard | Power BI
 
-An end-to-end, multi-page interactive **Microsoft Power BI** business intelligence dashboard built with a custom dark-mode UI to analyze sales revenue, product profitability, inventory levels, and regional growth.
+## 📌 Project Overview
 
----
+This project focuses on building an interactive and professional **Sales Dashboard using Microsoft Power BI** to analyze sales performance, profitability, product performance, and regional sales trends.
 
-## 🖥️ Dashboard Pages & Preview
+The dashboard transforms raw sales data into meaningful business insights through interactive visualizations, KPIs, and dynamic filters to support data-driven decision-making.
+
+## 🎯 Project Objectives
+
+- Analyze overall sales and profit performance.
+- Monitor total orders and average order value.
+- Identify top-performing products and categories.
+- Analyze monthly sales trends.
+- Evaluate regional sales performance.
+- Build an interactive dashboard for business reporting.
+
+## 🛠️ Tools & Technologies
+
+- **Microsoft Power BI** – Dashboard development and visualization.
+- **Power Query** – Data cleaning and transformation.
+- **DAX** – Measures and calculations.
+- **Python (Pandas)** – Data cleaning and exploratory data analysis.
+- **CSV** – Dataset format.
+
+## 📂 Dataset Information
+
+The project uses a cleaned E-Commerce sales dataset containing:
+
+- 5,000 records
+- 25 columns
+- Customer information
+- Order dates
+- Product and category details
+- Sales and profit information
+- Regional information
+- Quantity and discount details
+
+Dataset File: `superstore_sales_cleaned.csv`
+
+## 📈 Dashboard Pages
 
 ### 1. Executive Sales Overview
-Tracks overall business health with key KPIs (**Total Sales**, **Total Profit**, **Total Orders**, **Average Order Value**), monthly revenue trends, category-wise sales breakdown, top-performing products, and regional distribution.
-![Sales Overview](1_Sales_Overview.png)
+- Total Sales
+- Total Profit
+- Total Orders
+- Average Order Value (AOV)
+- Monthly Revenue Trend
+- Sales by Category
+- Top Performing Products
+- Regional Performance
 
-### 2. Product Performance & Inventory Analysis
-Evaluates category-level revenue and profit margins, stock level distribution via Treemap, and a comprehensive **Product Performance Matrix** for granular SKU-level decision-making.
-![Product Analytics](2_Product_Analytics.png)
+### 2. Product Analytics
+- Product-level sales performance
+- Top-performing products
+- Category analysis
+- Product profitability
 
-### 3. Regional & Geographic Analysis
-Highlights geographic sales concentration across cities and regions using interactive maps, top-performing cities, and Month-over-Month (MoM) regional growth rankings.
-![Regional Analysis](3_Regional_Analysis.png)
+### 3. Regional Analysis
+- Regional sales performance
+- Geographical sales distribution
+- Regional comparison
+
+## 📊 Key DAX Measures
+
+The project includes DAX measures such as:
+
+- Total Sales
+- Total Profit
+- Total Orders
+- Total Quantity Sold
+- Average Order Value (AOV)
+- Profit Margin %
+- Average Selling Price
+- Monthly Sales
+- Previous Month Sales
+- Month-over-Month (MoM) Growth %
+
+## ⚙️ Key Features
+
+- Interactive Year, Region, and Category slicers.
+- Dynamic KPI cards.
+- Monthly sales trend analysis.
+- Product and category performance analysis.
+- Regional sales visualization.
+- Interactive report navigation.
+- Date table with relationship to the sales data.
+
+## 🚀 How to Use
+
+1. Download or clone this repository.
+2. Install Microsoft Power BI Desktop.
+3. Open `Sales Dashboard.pbix`.
+4. If prompted, update the dataset file path.
+5. Refresh the data if required.
+6. Explore the interactive dashboard using slicers and filters.
+
+## 💡 Skills Demonstrated
+
+- Data Cleaning and Transformation
+- Exploratory Data Analysis (EDA)
+- Data Modeling
+- DAX Calculations
+- Data Visualization
+- Business Intelligence
+- Dashboard Design
+- Business Performance Analysis
+
+## 👨‍💻 Author
+
+**Muhammad Hashir**
+
+BS Data Science Student | Aspiring Data Analyst
+
+**Skills:** SQL | Python | Advanced Excel | Power BI | Pandas | Data Visualization
 
 ---
 
-## 🛠️ Technical Stack & Key Features
-
-* **Data Cleaning & Transformation (Power Query):** Handled missing values, standardized data types, and structured raw sales records for reporting.
-* **Data Modeling (Star Schema):** Built a relational model connecting the `Sales` fact table with a dedicated `DimDate` calendar table for accurate time-intelligence analysis.
-* **Custom DAX Measures:**
-  * `Total Sales` & `Total Profit`
-  * `Total Orders` & `Average Order Value (AOV)`
-  * `Profit Margin %`
-  * `MoM Sales Growth %`
-  * `Distinct City Count` & `Top Performing City`
-* **Interactive UI/UX Design:**
-  * Custom dark-navy glassmorphism layout (`1920x1080`).
-  * Seamless multi-page left sidebar navigation using transparent action buttons.
-  * Dynamic slicers (**Year**, **Region**, **Category**) and cross-filtering across visuals.
-
----
-
-## 📂 Repository Contents
-
-* `Sales_Analytics_Dashboard.pbix` — Complete Power BI Desktop report file with data model, DAX measures, and visuals.
-* `1_Sales_Overview.png` — High-resolution screenshot of Page 1.
-* `2_Product_Analytics.png` — High-resolution screenshot of Page 2.
-* `3_Regional_Analysis.png` — High-resolution screenshot of Page 3.
-
----
-
-## 🚀 How to Use This Project
-
-1. Click on **`Sales_Analytics_Dashboard.pbix`** in this repository and click **Download raw file**.
-2. Open the file in **Microsoft Power BI Desktop**.
-3. Use the top slicers (**Year**, **Region**, **Category**) to filter data dynamically, and **`Ctrl + Click`** the left sidebar tabs to navigate between pages.
+⭐ If you find this project useful, feel free to explore the repository!
